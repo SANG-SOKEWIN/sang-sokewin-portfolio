@@ -194,7 +194,7 @@ export default function Portfolio() {
           <Reveal className="about-copy" delay={0.1}>
             <p className="lead">I&apos;m pursuing a dual degree in IT Management and Computer Science at the American University of Phnom Penh and Fort Hays State University.</p>
             <p>I enjoy creating software that makes a clear difference—whether that means streamlining a workflow, supporting language technology, or helping an event run well. My academic work has taken me from full-stack development to cloud foundations and intelligent robotics.</p>
-            <div className="stat-grid"><div><strong>3.79</strong><span>GPA / 4.00</span></div><div><strong>2028</strong><span>Expected graduation</span></div><div><strong>02</strong><span>Software projects</span></div></div>
+            <div className="stat-grid"><div><strong>3.79</strong><span>GPA / 4.00</span></div><div><strong>2028</strong><span>Expected graduation</span></div><div><strong>03</strong><span>Software projects</span></div></div>
           </Reveal>
         </div>
         <div className="milestone-grid">
@@ -213,7 +213,7 @@ export default function Portfolio() {
       </section>
 
       <section id="projects" className="section-shell projects-section">
-        <Reveal className="section-heading section-heading-split"><div><p className="eyebrow">03 / SELECTED WORK</p><h2>Ideas, made<br /><em>useful.</em></h2></div><p>Two projects shaped around practical language technology and business workflows.</p></Reveal>
+        <Reveal className="section-heading section-heading-split"><div><p className="eyebrow">03 / SELECTED WORK</p><h2>Ideas, made<br /><em>useful.</em></h2></div><p>Three projects shaped around practical language technology, AI automation, and business workflows.</p></Reveal>
         <div className="projects-grid">{projects.map((project, index) => <ProjectCard key={project.id} project={project} wide={index === 0} onOpen={project.id === "synctype" ? () => setActiveProject("synctype") : undefined} />)}</div>
       </section>
 

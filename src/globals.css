@@ -260,6 +260,10 @@ h2 em { font-style: normal; color: var(--accent); }
 .project-visual.invoice-generator { color: #144435; background: #d9efe7; }
 :root[data-theme="dark"] .project-visual { background: #29375d; color: #e6ecff; }
 :root[data-theme="dark"] .project-visual.invoice-generator { color: #e1fbef; background: #1d4539; }
+.project-visual.dubify { color: #4b2a5e; background: #f0e2f7; }
+:root[data-theme="dark"] .project-visual.dubify { color: #f6e8ff; background: #45305a; }
+.projects-grid > :nth-child(3) { grid-column: 1 / -1; }
+@media (min-width: 821px) { .projects-grid > :nth-child(3) .project-card { display: grid; grid-template-columns: 1.23fr .77fr; column-gap: 28px; align-content: start; } .projects-grid > :nth-child(3) .project-visual { grid-row: 1 / span 4; } }
 .project-visual > span { position: relative; z-index: 1; font-size: 13px; font-weight: 800; }
 .project-visual > p { position: relative; z-index: 1; max-width: 260px; margin: auto 0 0; font-size: clamp(21px, 2.5vw, 35px); line-height: 1.05; font-weight: 700; letter-spacing: -.06em; }
 .project-visual > div { position: absolute; width: 64%; aspect-ratio: 1; right: -11%; top: -21%; border: 1px solid currentColor; border-radius: 50%; opacity: .36; }

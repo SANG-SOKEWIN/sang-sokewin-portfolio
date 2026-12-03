@@ -27,6 +27,7 @@ I turn practical ideas into dependable, people-centred software, from language t
 | --- | --- | --- |
 | [**Synctype**](https://synctype-translator.vercel.app/) | Converts Romanized Khmer into Khmer script using dictionary lookup and MarianMT-powered translation. | FastAPI, React, Vite, Python |
 | **Invoice Generator** | Desktop app for creating, managing, and tracking invoices, with customer, inventory, and tax workflows. | Python, customtkinter, SQLite, docxtpl |
+| **Dubify** | AI video dubbing app with an event-driven Gemini and Telegram pipeline for Khmer content generation and completion notifications. | Python, FastAPI, React, TypeScript, Electron, Gemini API |
 
 ## Leadership
 
