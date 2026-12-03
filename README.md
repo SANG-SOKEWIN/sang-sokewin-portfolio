@@ -1,63 +1,56 @@
+<div align="center">
+
 # SANG Sokewin
 
-Student builder and organizer based in Phnom Penh, Cambodia. This repository holds the source for my personal portfolio.
+**IT Management & Computer Science Student · Builder · Community Organizer**
 
-**Live site:** https://sang-sokewin.github.io/sang-sokewin-portfolio/
+Phnom Penh, Cambodia · AUPP + Fort Hays State University
 
-## About me
+[**View Portfolio**](https://sang-sokewin.github.io/sang-sokewin-portfolio/) · [**Email**](mailto:sokewinsang@gmail.com)
 
-I build practical software, from language tools for Khmer speakers to business apps for small teams. Outside of code, I take on leadership and organizing roles in student government, startup communities, and charity events.
+![React](https://img.shields.io/badge/React-19-61DAFB?logo=react&logoColor=white)
+![TypeScript](https://img.shields.io/badge/TypeScript-5-3178C6?logo=typescript&logoColor=white)
+![Vite](https://img.shields.io/badge/Vite-8-646CFF?logo=vite&logoColor=white)
+![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-4-06B6D4?logo=tailwindcss&logoColor=white)
 
-## Featured projects
-
-- **Synctype**: converts Romanized Khmer into Khmer script using dictionary lookup and MarianMT translation. Built with FastAPI, React, and Vite.
-- **Invoice Generator**: a desktop app for creating, managing, and tracking invoices, with customer, inventory, and tax workflows.
-
-## Skills
-
-- **Languages and databases:** Python, Java, C++, JavaScript, HTML, SQLite
-- **Frameworks and tools:** FastAPI, React, Vite, customtkinter, docxtpl
-- **Professional tools:** Microsoft Office, Excel, Google Workspace
-
-## Contact
-
-Email: sokewinsang@gmail.com
+</div>
 
 ---
 
-## Built with
+## About
 
-React, TypeScript, Vite, Tailwind CSS, Framer Motion, and Lucide icons. Deployed to GitHub Pages with GitHub Actions.
+I turn practical ideas into dependable, people-centred software, from language tools for Khmer speakers to business apps for small teams. Alongside building, I lead and organize in student government, startup communities, and charity initiatives.
 
-## Run it locally
+## Featured Projects
+
+| Project | Description | Stack |
+| --- | --- | --- |
+| [**Synctype**](https://synctype-translator.vercel.app/) | Converts Romanized Khmer into Khmer script using dictionary lookup and MarianMT-powered translation. | FastAPI, React, Vite, Python |
+| **Invoice Generator** | Desktop app for creating, managing, and tracking invoices, with customer, inventory, and tax workflows. | Python, customtkinter, SQLite, docxtpl |
+
+## Leadership
+
+| Role | Organization | Period |
+| --- | --- | --- |
+| Public Affairs Officer | AUPP Trading Club | Sep 2026 – Present |
+| Executive Secretary | Student Government Association (SGA) | Jun 2025 – Jun 2026 |
+| Marketing & Communications Lead | Startup Grind | Jun 2025 – Jan 2026 |
+
+## Skills
+
+- **Languages & databases:** Python, Java, C++, JavaScript, HTML, SQLite
+- **Frameworks & tools:** FastAPI, React, Vite, customtkinter, docxtpl
+- **Professional tools:** Microsoft Office, Excel, Google Workspace
+
+## About This Site
+
+Built with React, TypeScript, Vite, Tailwind CSS, and Framer Motion, and deployed to GitHub Pages with GitHub Actions.
 
 ```bash
 npm install
 npm run dev
 ```
 
-Build the production site into `dist/` and preview it:
+## Contact
 
-```bash
-npm run build
-npm run preview
-```
-
-## Project structure
-
-```
-src/
-  main.tsx       App entry point
-  portfolio.tsx  Page layout and components
-  content.ts     All text, projects, experience, and skills
-  globals.css    Styles
-public/assets/   Images (profile, projects, events, certificates)
-```
-
-## Updating content
-
-Edit `src/content.ts` to change text, projects, experience, or skills. Put images in `public/assets/` and keep the paths in `src/content.ts` matching the file names.
-
-## Deployment
-
-Every push to `main` runs `.github/workflows/deploy.yml`, which builds the site and publishes it to GitHub Pages.
+Open to internships, collaborations, and meaningful opportunities. Reach me at **sokewinsang@gmail.com**.
