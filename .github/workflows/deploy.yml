@@ -27,9 +27,9 @@ jobs:
           node-version: 22
           cache: npm
       - run: npm ci
-      - run: npm run build:pages
+      - run: npm run build
       - uses: actions/upload-pages-artifact@v3
         with:
-          path: ./dist-pages
+          path: ./dist
       - id: deployment
         uses: actions/deploy-pages@v4

@@ -1,5 +1,5 @@
 import { createRoot } from "react-dom/client";
-import Portfolio from "../app/portfolio";
-import "../app/globals.css";
+import Portfolio from "./portfolio";
+import "./globals.css";
 
 createRoot(document.getElementById("root")!).render(<Portfolio />);

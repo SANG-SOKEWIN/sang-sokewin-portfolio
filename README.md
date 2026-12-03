@@ -36,15 +36,27 @@ npm install
 npm run dev
 ```
 
-To build the static version used on GitHub Pages:
+Build the production site into `dist/` and preview it:
 
 ```bash
-npm run build:pages
+npm run build
+npm run preview
+```
+
+## Project structure
+
+```
+src/
+  main.tsx       App entry point
+  portfolio.tsx  Page layout and components
+  content.ts     All text, projects, experience, and skills
+  globals.css    Styles
+public/assets/   Images (profile, projects, events, certificates)
 ```
 
 ## Updating content
 
-All text, projects, experience, and skills live in `app/content.ts`. Images go in `public/assets/`; keep the image paths in `app/content.ts` matching the file names.
+Edit `src/content.ts` to change text, projects, experience, or skills. Put images in `public/assets/` and keep the paths in `src/content.ts` matching the file names.
 
 ## Deployment
 
