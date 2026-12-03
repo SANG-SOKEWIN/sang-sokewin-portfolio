@@ -1,24 +1,51 @@
-# SANG Sokewin Portfolio
+# SANG Sokewin
 
-An animated, responsive portfolio built with React, TypeScript, Vite/Vinext, Tailwind CSS, Framer Motion, React Three Fiber, and Lucide.
+Student builder and organizer based in Phnom Penh, Cambodia. This repository holds the source for my personal portfolio.
 
-## Run locally
+**Live site:** https://sang-sokewin.github.io/sang-sokewin-portfolio/
+
+## About me
+
+I build practical software, from language tools for Khmer speakers to business apps for small teams. Outside of code, I take on leadership and organizing roles in student government, startup communities, and charity events.
+
+## Featured projects
+
+- **Synctype**: converts Romanized Khmer into Khmer script using dictionary lookup and MarianMT translation. Built with FastAPI, React, and Vite.
+- **Invoice Generator**: a desktop app for creating, managing, and tracking invoices, with customer, inventory, and tax workflows.
+
+## Skills
+
+- **Languages and databases:** Python, Java, C++, JavaScript, HTML, SQLite
+- **Frameworks and tools:** FastAPI, React, Vite, customtkinter, docxtpl
+- **Professional tools:** Microsoft Office, Excel, Google Workspace
+
+## Contact
+
+Email: sokewinsang@gmail.com
+
+---
+
+## Built with
+
+React, TypeScript, Vite, Tailwind CSS, Framer Motion, and Lucide icons. Deployed to GitHub Pages with GitHub Actions.
+
+## Run it locally
 
 ```bash
 npm install
 npm run dev
 ```
 
-## Updating content and assets
+To build the static version used on GitHub Pages:
 
-All facts, projects, experience, and technologies live in `app/content.ts`. Asset folders are pre-created under `public/assets/` for a profile photo, projects, organizations, events, and certificates. Keep image paths in `app/content.ts` aligned with the files you add.
+```bash
+npm run build:pages
+```
 
-The placeholders intentionally preserve layout while assets are missing.
+## Updating content
 
-## Privacy
+All text, projects, experience, and skills live in `app/content.ts`. Images go in `public/assets/`; keep the image paths in `app/content.ts` matching the file names.
 
-The site does not display a phone number, date of birth, or residential address. The CV control opens an email request, rather than publishing the supplied CV with those details. Replace `cvLink` in `app/content.ts` only after preparing a public-safe CV.
+## Deployment
 
-## GitHub Pages
-
-The workflow in `.github/workflows/deploy.yml` runs `npm run build:pages`, a Vite static build configured with relative asset paths for GitHub Pages. Connect the repository to GitHub, enable Pages with **GitHub Actions** as its source, then push `main`.
+Every push to `main` runs `.github/workflows/deploy.yml`, which builds the site and publishes it to GitHub Pages.
