@@ -267,7 +267,7 @@ function ProjectCard({ project, wide, onOpen }: { project: (typeof projects)[num
   return (
     <Reveal>
       <article ref={ref} className={`project-card ${wide ? "project-wide" : ""} ${onOpen ? "project-card-interactive" : ""}`} onMouseMove={tilt} onMouseLeave={() => { ref.current?.style.setProperty("--rx", "0deg"); ref.current?.style.setProperty("--ry", "0deg"); }} onClick={onOpen} onKeyDown={(event) => { if (onOpen && (event.key === "Enter" || event.key === " ")) { event.preventDefault(); onOpen(); } }} role={onOpen ? "button" : undefined} tabIndex={onOpen ? 0 : undefined} aria-label={onOpen ? `Open ${project.name} project details` : undefined}>
-        <div className={`project-visual ${project.id}`}>{project.id === "synctype" ? <><SynctypeHomepagePreview /><span className="project-preview-number">{project.number}</span></> : <><span>{project.number}</span><p>{project.label}</p><div aria-hidden="true" /></>}</div>
+        <div className={`project-visual ${project.id}`}>{project.id === "synctype" ? <><SynctypeHomepagePreview /><span className="project-preview-number">{project.number}</span></> : project.id === "dubify" ? <><img className="project-preview-image" src="./assets/projects/dubify/app-screenshot.png" alt="Dubify app interface" /><span className="project-preview-number">{project.number}</span></> : <><span>{project.number}</span><p>{project.label}</p><div aria-hidden="true" /></>}</div>
         <div className="project-info"><div><p>{project.label}</p><h3>{project.name}</h3></div><ArrowUpRight /></div>
         <p className="project-description">{project.description}</p><p className="project-details">{project.details}</p>
         <div className="tag-list">{project.technologies.map((tech) => <span key={tech}>{tech}</span>)}</div>
