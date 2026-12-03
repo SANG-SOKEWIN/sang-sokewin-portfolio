@@ -354,6 +354,7 @@ footer a { display: inline-flex; align-items: center; gap: 5px; color: var(--tex
 .project-modal-header > p:last-child { margin: 12px 0 0; color: var(--muted); font-size: 16px; }
 .synctype-preview { height: 310px; margin: 28px 42px 0; overflow: hidden; border: 1px solid #e1e2df; border-radius: 18px; background: #f8f8f4; }
 .synctype-preview .synctype-homepage-preview { object-position: 50% 28%; }
+.synctype-preview.dubify-preview { height: auto; } .dubify-full-preview { display: block; width: 100%; height: auto; }
 .project-modal-content { padding: 38px 58px 48px; }
 .project-modal-content h3 { margin: 0 0 13px; font-size: 24px; letter-spacing: -.045em; }
 .project-modal-content section > p { max-width: 835px; margin: 0; color: var(--muted); font-size: 16px; line-height: 1.75; }
